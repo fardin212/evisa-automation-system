@@ -1,0 +1,10 @@
+Copyright (c) 2026
+
+All rights reserved.
+
+This software and associated documentation files are proprietary.
+
+Unauthorized copying, reverse engineering, redistribution,
+or modification of this software, via any medium,
+is strictly prohibited without the express written permission
+of the software owner.
